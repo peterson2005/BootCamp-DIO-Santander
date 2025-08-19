@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 01</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        #titulo {
+            text-align: center;
+            font-size: xx-large;
+        }
+        article {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+            border-radius: 8px;
+            font-size: larger;
+        }
+        header {
+        background-color: lightgray; /* Cor de fundo do cabeçalho */
+        padding: 20px 0; /* Espaçamento interno */
+        text-align: left; /* Centraliza o conteúdo */
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra para destacar o cabeçalho */
+        }
+        #indice {
+        margin: 0%;
+        font-size: xx-large;
+        margin-left: 1%;
+        }
+        .caixa p {
+            text-indent: 20px; /* Aplica o recuo de 20px na primeira linha de cada parágrafo */
+        }
+        footer {
+            text-align: center;
+            margin: 0%;
+            margin: solid;
+            background-color: black;
+            color: #ffffff;
+            padding: 0%;
+        }
+        #titulofooter {
+            margin: 0%;
+            padding: 0%;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="titulo">Resumo Curso HTML Semântico BootCamp DIO</h1>
+    <header>
+        <h2 id="indice">Índice</h2>
+        <ol>
+            <li><a href="#primeiro">Tags de Texto: Formatação e Estilo</a></li>
+            <li><a href="#tags-listas">Tags de Listas: Organizando Conteúdo</a></li>
+            <li><a href="#tags-link">Tags de Link e Navegação: Conectando Páginas</a></li>
+            <li><a href="#tags-quebra">Tags de Quebra e Separação: Estruturando Conteúdo</a></li>
+            <li><a href="#tags-matematica">Tags Matemáticas: Exibindo Expressões</a></li>
+            <li><a href="#tags-semanticas">Tags Semânticas e de Acessibilidade: Melhorando a Estrutura e Acessibilidade</a></li>
+            <li><a href="#tags-tabela">Tags de Tabela: Organizando Dados em Tabelas</a></li>
+            <li><a href="#tags-formulario">Tags de Formulário: Coletando Dados do Usuário</a></li>
+            <li><a href="#tags-imagens">Tags de Imagens e Mídia: Incorporando Conteúdo Visual e Multimídia</a></li>
+            <li><a href="#tags-estilo">Tags de Estilo: Personalizando o Visual</a></li>
+            <li><a href="#tags-script">Tags de Script e Interatividade: Adicionando Funcionalidade e Dinamismo</a></li>
+        </ol>
+    </header>
+    <main>
+        <article>
+            <div class="caixa">
+                <h2 id="primeiro">01. Tags de Texto: Formatação e Estilo</h2>
+                <p>As tags de texto são usadas para modificar o estilo ou o formato do texto. Elas permitem alterar a aparência do conteúdo textual de maneira simples e eficiente.</p>
+                <ul>
+                    <li><strong>&lt;h1&gt; até &lt;h6&gt;</strong>: Cabeçalhos de diferentes níveis, com &lt;h1&gt; sendo o mais importante e &lt;h6&gt; o menos.</li>
+                    <li><strong>&lt;p&gt;</strong>: Define um parágrafo de texto.</li>
+                    <li><strong>&lt;mark&gt;</strong>: Destaca o texto, geralmente com fundo amarelo.</li>
+                    <li><strong>&lt;small&gt;</strong>: Aplica um tamanho de texto menor.</li>
+                    <li><strong>&lt;i&gt;</strong>: Formata o texto em itálico.</li>
+                    <li><strong>&lt;u&gt;</strong>: Aplica sublinhado ao texto.</li>
+                    <li><strong>&lt;strong&gt;</strong>: Aplica ênfase forte (geralmente em negrito).</li>
+                    <li><strong>&lt;font&gt;</strong>: Modifica o estilo da fonte (não recomendado em HTML5, mas útil para aprendizado).</li>
+                    <li><strong>&lt;del&gt;</strong>: Exibe texto com uma linha cortada, indicando que foi deletado.</li>
+                    <li><strong>&lt;abbr&gt;</strong>: Abreviação ou sigla, com a possibilidade de mostrar o texto completo ao passar o mouse sobre ela.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-listas">02. Tags de Listas: Organizando Conteúdo</h2>
+                <p>Essas tags são usadas para criar listas ordenadas e não ordenadas, permitindo organizar o conteúdo de maneira clara e estruturada.</p>
+                <ul>
+                    <li><strong>&lt;ol&gt;</strong>: Cria uma lista ordenada (numerada).</li>
+                    <li><strong>&lt;ul&gt;</strong>: Cria uma lista não ordenada (com marcadores).</li>
+                    <li><strong>&lt;li&gt;</strong>: Define um item dentro de uma lista.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-link">03. Tags de Link e Navegação: Conectando Páginas</h2>
+                <p>As tags de link permitem criar conexões entre páginas dentro de um site ou entre sites, facilitando a navegação.</p>
+                <ul>
+                    <li><strong>&lt;a&gt;</strong>: Define um link para outra página ou local dentro da mesma página, com o atributo <strong>href</strong> definindo o destino do link.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-quebra">04. Tags de Quebra e Separação: Estruturando Conteúdo</h2>
+                <p>Essas tags são usadas para dividir ou separar diferentes partes do conteúdo, criando uma estrutura mais organizada.</p>
+                <ul>
+                    <li><strong>&lt;hr&gt;</strong>: Insere uma linha horizontal para dividir o conteúdo ou indicar uma mudança de tópico.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-matematica">05. Tags Matemáticas: Exibindo Expressões</h2>
+                <p>Essas tags são usadas para exibir expressões matemáticas com formatação especial, como subescritos e sobrescritos.</p>
+                <ul>
+                    <li><strong>&lt;sub&gt;</strong>: Define texto com subescrito.</li>
+                    <li><strong>&lt;sup&gt;</strong>: Define texto com sobrescrito.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-semanticas">06. Tags Semânticas e de Acessibilidade: Melhorando a Estrutura e Acessibilidade</h2>
+                <p>As tags semânticas e de acessibilidade melhoram a leitura e a navegação por tecnologias assistivas, além de proporcionar uma estrutura mais clara ao conteúdo.</p>
+                <ul>
+                    <li><strong>&lt;article&gt;</strong>: Define um conteúdo independente e reutilizável, como um post de blog ou artigo.</li>
+                    <li><strong>&lt;section&gt;</strong>: Define uma seção de conteúdo, geralmente com um título, que pode ser um grupo de conteúdo relacionado.</li>
+                    <li><strong>&lt;nav&gt;</strong>: Define uma seção de navegação.</li>
+                    <li><strong>&lt;header&gt;</strong>: Cabeçalho de um documento ou seção, geralmente contendo informações introdutórias.</li>
+                    <li><strong>&lt;footer&gt;</strong>: Rodapé de um documento ou seção, onde informações adicionais são colocadas.</li>
+                    <li><strong>&lt;main&gt;</strong>: Define o conteúdo principal da página, sendo único e central.</li>
+                    <li><strong>&lt;aside&gt;</strong>: Conteúdo secundário, como uma barra lateral ou informações complementares.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-tabela">07. Tags de Tabela: Organizando Dados em Tabelas</h2>
+                <p>Essas tags são usadas para criar e organizar dados em tabelas, com linhas e células bem definidas.</p>
+                <ul>
+                    <li><strong>&lt;table&gt;</strong>: Define a tabela em si.</li>
+                    <li><strong>&lt;tr&gt;</strong>: Define uma linha dentro da tabela.</li>
+                    <li><strong>&lt;td&gt;</strong>: Define uma célula de dados dentro de uma linha.</li>
+                    <li><strong>&lt;th&gt;</strong>: Define uma célula de cabeçalho dentro de uma linha.</li>
+                    <li><strong>&lt;thead&gt;</strong>: Define o cabeçalho da tabela.</li>
+                    <li><strong>&lt;tbody&gt;</strong>: Define o corpo da tabela.</li>
+                    <li><strong>&lt;tfoot&gt;</strong>: Define o rodapé da tabela.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-formulario">08. Tags de Formulário: Coletando Dados do Usuário</h2>
+                <p>Essas tags são usadas para criar formulários, permitindo que o usuário envie dados para o servidor.</p>
+                <ul>
+                    <li><strong>&lt;form&gt;</strong>: Define um formulário para coleta de dados do usuário.</li>
+                    <li><strong>&lt;input&gt;</strong>: Define um campo de entrada no formulário.</li>
+                    <li><strong>&lt;textarea&gt;</strong>: Define um campo de texto multilinha.</li>
+                    <li><strong>&lt;button&gt;</strong>: Define um botão de envio.</li>
+                    <li><strong>&lt;label&gt;</strong>: Define um rótulo para um campo de formulário.</li>
+                    <li><strong>&lt;select&gt;</strong>: Define uma lista suspensa.</li>
+                    <li><strong>&lt;option&gt;</strong>: Define uma opção dentro de um campo <strong>&lt;select&gt;</strong>.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-imagens">09. Tags de Imagens e Mídia: Incorporando Conteúdo Visual e Multimídia</h2>
+                <p>Essas tags são usadas para incorporar imagens, vídeos e áudios em uma página HTML.</p>
+                <ul>
+                    <li><strong>&lt;img&gt;</strong>: Define uma imagem na página.</li>
+                    <li><strong>&lt;video&gt;</strong>: Define um vídeo na página.</li>
+                    <li><strong>&lt;audio&gt;</strong>: Define um áudio na página.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-estilo">10. Tags de Estilo: Personalizando o Visual</h2>
+                <p>Essas tags são usadas para aplicar estilos à página, alterando o visual e a formatação do conteúdo.</p>
+                <ul>
+                    <li><strong>&lt;style&gt;</strong>: Define um bloco de CSS interno.</li>
+                    <li><strong>&lt;link&gt;</strong>: Define uma relação com um arquivo CSS externo.</li>
+                    <li><strong>&lt;meta&gt;</strong>: Define metadados sobre o documento.</li>
+                </ul>
+            </div>
+
+            <div class="caixa">
+                <h2 id="tags-script">11. Tags de Script e Interatividade: Adicionando Funcionalidade e Dinamismo</h2>
+                <p>Essas tags são usadas para adicionar funcionalidades interativas à página, como scripts JavaScript.</p>
+                <ul>
+                    <li><strong>&lt;script&gt;</strong>: Define um bloco de código JavaScript.</li>
+                    <li><strong>&lt;noscript&gt;</strong>: Define conteúdo alternativo para navegadores sem suporte a JavaScript.</li>
+                    <li><strong>&lt;iframe&gt;</strong>: Define um quadro incorporado, permitindo a inserção de outros conteúdos HTML.</li>
+                </ul>
+            </div>
+
+        </article>
+    </main>
+
+    <footer>
+        <h4 id="titulofooter">Criado por @Peterson Honorato</h4>
+        <p id="titulofooter">@peterson_honorato00</p>
+        <p id="titulofooter">BootCamp DIO</p>
+    </footer>
+</body>
+</html>
